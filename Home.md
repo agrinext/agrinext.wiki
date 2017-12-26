@@ -16,6 +16,7 @@ There will be 2 parts
 ### User
 
 - Signup with OTP
+- Language
 - Points (User / Moderator / Admin)
 
 ### User Profile
@@ -23,27 +24,31 @@ There will be 2 parts
 - Name
 - Select Location
 
+### Language Master
+
+- Managed from back-end
+
 ### Location Master
 
 - Moderator can add / view / edit / delete / merge a location
 - Location in multiple languages
 
-### Produce Master
+### Item Master
 
-- Moderator can add / view / edit / delete Produce
+- Moderator can add / view / edit / delete Item
 - Produce should be in multiple languages
 
-### Add Produce for Sale
+### Add Produce
 
-- User can add / view / edit / delete Produce for sale
+- User can add / view / edit / delete Produce
 - Date (Month / Year)
 - Qty (Kg / Quintals / Tons)
-- Expected Price
+- Expected price
 - Last sale price
 
 ### Marketplace
 
-- Listing of Produce for Sale
+- Listing of Produce
 - Listing of Sellers
 - Filter based on Location, Produce
 - Produce View
@@ -63,4 +68,4 @@ There will be 2 parts
 - Invite
 - Admin
   - Locations
-  - Produce
+  - Item
