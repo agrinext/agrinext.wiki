@@ -1,4 +1,4 @@
-## AgriNext
+# AgriNext
 
 Goal to connect food producers and buyers in a common ecosystem.
 
@@ -11,24 +11,24 @@ There will be 2 parts
 1. Database back-end built on Frappé Framework
 2. User interface will be a mobile app built in Kotlin
 
-### App Features
+## App Features
 
-#### User
+### User
 
 - Signup with OTP
 - Points (User / Moderator / Admin)
 
-#### User Profile
+### User Profile
 
 - Name
 - Select Location
 
-#### Location Master
+### Location Master
 
 - Moderator can add / view / edit / delete / merge a location
 - Location in multiple languages
 
-#### Produce Master
+### Produce Master
 
 - Moderator can add / view / edit / delete Produce
 - Produce should be in multiple languages
